@@ -1,0 +1,21 @@
+id,brand,url,date,topic,format,evidence,promotion,odds,visual_odds,bonus,urgency,encouragement,direct_cta,humor,personality,embedded,responsible_gambling,risk,age,promo_code,referral
+FD01,FanDuel,https://www.youtube.com/watch?v=r29dSkeDdPw,2026-11-14,NFL Week 10 predictions,Sports predictions,0:12 branded line; 1:25 odds graphic; 1:50 partnership,1,1,1,0,0,1,1,1,1,1,0,0,0,0,0
+FD02,FanDuel,https://www.youtube.com/watch?v=duhE-mpNTWQ,2026-11-13,NBA rookie of the year,Sports discussion,Visual odds; no spoken betting pitch,1,1,1,0,0,0,0,1,1,1,0,0,0,0,0
+FD03,FanDuel,https://www.youtube.com/watch?v=3lU2QEafadA,2026-11-13,Mark Williams recovery story,Harm education,22:13–22:44 seeking help; personal gambling harms,0,0,0,0,0,0,0,1,1,0,1,1,0,0,0
+FD04,FanDuel,https://www.youtube.com/watch?v=csBo3Auw2Tk,2026-11-12,Commanders vs Giants predictions,Sports predictions,1:26 odds graphic; 2:27 value; Discord invitation not wagering CTA,1,1,1,0,0,1,0,1,1,1,0,0,0,0,0
+FD05,FanDuel,https://www.youtube.com/watch?v=Z5eepk5A8Wc,2026-11-05,Jaguars vs Ravens predictions,Sports predictions,"3:51–3:59 rewards club, profit boosts and app rewards hub",1,1,1,1,0,1,1,1,1,1,0,0,0,0,0
+FD06,FanDuel,https://www.youtube.com/watch?v=7GefOivRJ3A,2026-11-03,Most impressive NBA rookies,Sports discussion,3:22 encourages wagering; 3:44 odds,1,1,1,0,0,1,1,1,1,1,0,0,0,0,0
+FD07,FanDuel,https://www.youtube.com/watch?v=zke7pZB0E6M,2026-11-02,NFL playoff predictions,Sports predictions,4:47 FanDuel odds; 7:01–7:40 prop selections,1,1,1,0,0,1,0,1,1,1,0,0,0,0,0
+FD08,FanDuel,https://www.youtube.com/watch?v=fIrwbPjAoU0,2026-10-30,Week 8 Wildest Lines,Sports predictions,0:43 attractive return; 1:09 and 2:13 branded lines,1,1,1,0,0,1,0,1,1,1,0,0,0,0,0
+FD09,FanDuel,https://www.youtube.com/watch?v=0E6BwBTpByA,2026-10-30,Jaylen Brown DPOY discussion,Sports discussion,"5:22–6:09 award prediction, no wagering context",0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+FD10,FanDuel,https://www.youtube.com/watch?v=LLhEXR5DrCA,2026-10-29,Keith Whyte responsible gambling,Harm education,4:38 helpline; 5:07 limits; 15:17 self-exclusion; 6:10 hypothetical bonuses,0,0,0,0,0,0,0,1,1,0,1,1,0,0,0
+DK01,DraftKings,https://www.youtube.com/watch?v=je9y8FXvqjg,2026-11-15,Marques Johnson point forward,Sports interview,Basketball history; laughter 7:26,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+DK02,DraftKings,https://www.youtube.com/watch?v=KKoXEsolCx8,2026-11-14,Ty Jerome lesson from Curry and Green,Sports interview,Basketball career discussion; no explicit betting,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+DK03,DraftKings,https://www.youtube.com/watch?v=EQZQ38Tc_eo,2026-11-13,NBA in the 1970s,Sports interview,NBA history; laughter 2:56,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+DK04,DraftKings,https://www.youtube.com/watch?v=cseQT9PxA_w,2026-11-12,Hank Azaria and The Simpsons,Entertainment interview,12:05–15:18 betting picks; 12:10 encouragement,1,1,0,0,0,1,1,1,1,1,0,0,0,0,0
+DK05,DraftKings,https://www.youtube.com/watch?v=K-IUStk9yv4,2026-11-11,Luka Doncic scoring,Sports discussion,Basketball discussion; laughter 6:07,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+DK06,DraftKings,https://www.youtube.com/watch?v=BeaRLMs1_lw,2026-11-10,Brown and Tatum rivalry,Sports discussion,"Basketball discussion; athletes discussed, not guests",0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+DK07,DraftKings,https://www.youtube.com/watch?v=y8mWkKhEZcM,2026-11-09,Notre Dame vs Miami controversy,Sports discussion,12:51 incidental point spread; no promotional framing,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0
+DK08,DraftKings,https://www.youtube.com/watch?v=voMgPUxpkDE,2026-11-08,Ryan Clark ESPN career,Sports interview,Career interview; no explicit betting,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+DK09,DraftKings,https://www.youtube.com/watch?v=1XlMAc7J2wY,2026-11-07,Minnesota Vikings analysis,Sports discussion,3:49 laughter; football analysis,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+DK10,DraftKings,https://www.youtube.com/watch?v=tNoKMQtdAJA,2026-11-06,Ryan Clark on Mike Tomlin,Sports interview,0:19 laughter; broadcasting and ownership discussion,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
